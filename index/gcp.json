@@ -2,6 +2,15 @@
   "version": 1,
   "provider": "gcp",
   "entries": {
+    "10.6.0": {
+      "observedAt": "2026-12-03T07:26:31.961534748+00:00",
+      "hashes": {
+        "darwin-amd64": "sha256-nhHHrSQ1YneTd9juIyiBPsAuUR6gBsjXEjjiH9nRcUk=",
+        "darwin-arm64": "sha256-K+B4iSifsTkILQ1gD2Mn/NSdHCVvhq3hv5hcUKrjLeA=",
+        "linux-amd64": "sha256-49wKvz79ZcHHOyC2X6imVVWrYH/88QmJyaPFbaAu1o4=",
+        "linux-arm64": "sha256-pin++waPn1g3ZLHLU3Ky6zCtDWda6FIsqP0LgVIIbtI="
+      }
+    },
     "10.5.0": {
       "observedAt": "2026-11-18T20:33:51.627861297+00:00",
       "hashes": {
@@ -72,6 +81,15 @@
         "darwin-arm64": "sha256-qzx7foUfMsrsmA1gtgLJSZ6f54p+Lf5i+R6rqypAkNw=",
         "linux-amd64": "sha256-JHhNFKuSlQ89y9tEb5nm2eju0zZVwj6FEdCAR0TMsC8=",
         "linux-arm64": "sha256-wVMHt9Hy1ERf7Wv/rzbC94wRmRJ+ZtQxcOSoZdrpeuk="
+      }
+    },
+    "9.37.6": {
+      "observedAt": "2026-12-03T07:26:31.961534748+00:00",
+      "hashes": {
+        "darwin-amd64": "sha256-PXxAW5EV3IdnQz4XVh1uztxD7YYGrkU9SaY3Xuz+Cm8=",
+        "darwin-arm64": "sha256-UYxUhzzJ8piG6YUPvmfwQ2rRp1zO+S7224Zo4GmJaa0=",
+        "linux-amd64": "sha256-epp8q1NVZ8tM6glYqgMnL6C737+67No57PaWmAqjs0c=",
+        "linux-arm64": "sha256-vR1Q1D8Imc856jrI2gHtMkZcA83F1vvn3NhrA/Py4Fs="
       }
     },
     "9.37.5": {

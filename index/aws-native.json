@@ -2,6 +2,16 @@
   "version": 1,
   "provider": "aws-native",
   "entries": {
+    "1.88.0": {
+      "observedAt": null,
+      "hashes": {},
+      "misses": {
+        "darwin-amd64": "2026-12-03T07:26:31.961534748+00:00",
+        "darwin-arm64": "2026-12-03T07:26:31.961534748+00:00",
+        "linux-amd64": "2026-12-03T07:26:31.961534748+00:00",
+        "linux-arm64": "2026-12-03T07:26:31.961534748+00:00"
+      }
+    },
     "1.87.0": {
       "observedAt": null,
       "hashes": {},
