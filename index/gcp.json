@@ -83,6 +83,15 @@
         "linux-arm64": "sha256-wVMHt9Hy1ERf7Wv/rzbC94wRmRJ+ZtQxcOSoZdrpeuk="
       }
     },
+    "9.37.7": {
+      "observedAt": "2026-12-04T07:57:30.148368636+00:00",
+      "hashes": {
+        "darwin-amd64": "sha256-zaDBmXzKdJwpanAMI/FBsWm61kQfwWrSBRWWieeJGfU=",
+        "darwin-arm64": "sha256-/akVMCTcWENLnH0jwCLIsHl58BY5bg5QtN1gLfGqPQw=",
+        "linux-amd64": "sha256-nrJcOSfitfhgG/BMQK9wRpu9dBc+YvVK/7C7MVb8GlI=",
+        "linux-arm64": "sha256-OXVlp8rBg6tEGH38c03IAQl7uT2rSNL0KYO7/N2KbPY="
+      }
+    },
     "9.37.6": {
       "observedAt": "2026-12-03T07:26:31.961534748+00:00",
       "hashes": {
