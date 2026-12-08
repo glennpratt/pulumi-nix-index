@@ -2,6 +2,15 @@
   "version": 1,
   "provider": "aws",
   "entries": {
+    "7.56.0": {
+      "observedAt": "2026-12-08T02:03:22.967117642+00:00",
+      "hashes": {
+        "darwin-amd64": "sha256-M8pKB/h87/0+D7h+ILUuDb1f4/2o8EgCsy7uZmMHVDs=",
+        "darwin-arm64": "sha256-/WOkxcTPnCP8+uD3cBLhvFmr8HseYMUNwZ1n67oo5G8=",
+        "linux-amd64": "sha256-f/aFYP5ytF0QimAz01qPCohptIHlgJCH//fLSDNTvG0=",
+        "linux-arm64": "sha256-qxlXe02MxIaokIeVrJcYCB/Ya3ARPTgmV31RW+OxLFI="
+      }
+    },
     "7.55.0": {
       "observedAt": "2026-11-13T19:44:09.802276406+00:00",
       "hashes": {

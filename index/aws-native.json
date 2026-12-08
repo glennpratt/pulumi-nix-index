@@ -2,6 +2,15 @@
   "version": 1,
   "provider": "aws-native",
   "entries": {
+    "1.89.0": {
+      "observedAt": "2026-12-08T02:03:22.967117642+00:00",
+      "hashes": {
+        "darwin-amd64": "sha256-TjNh5DGOqlWxbkwuWMZAXWJQyAUMg9Yrwj+7aDb1lm0=",
+        "darwin-arm64": "sha256-1pE8JeOKEwjtwnsaRNvWS6hHrEaxNaMB8Q+rQgOvYYg=",
+        "linux-amd64": "sha256-yemZZ+km+H9j/kEMCcAiiqIUT/Fp3l/DlyIct5uPhkQ=",
+        "linux-arm64": "sha256-UxZRYb3UHnKTtIe3YprEORiVXZkdKdzThYvBEQ5BzZY="
+      }
+    },
     "1.88.0": {
       "observedAt": null,
       "hashes": {},
