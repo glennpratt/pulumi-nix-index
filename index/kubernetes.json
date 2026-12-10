@@ -2,6 +2,15 @@
   "version": 1,
   "provider": "kubernetes",
   "entries": {
+    "4.35.2": {
+      "observedAt": "2026-12-10T03:05:45.145874963+00:00",
+      "hashes": {
+        "darwin-amd64": "sha256-5YQyFSRV0nPMK3JD4rb2mFGqBlclVydidzZo1pzRbO4=",
+        "darwin-arm64": "sha256-rnaV7EuUuS5mdrdXbmKqPmCq1Y3u8KaaoHurBS3iwM8=",
+        "linux-amd64": "sha256-+gatIbqU+N+voDNl2YFze9IfEAWufIs2gJ38z2hpiaE=",
+        "linux-arm64": "sha256-6AKotelNlYKwvCu70syQWSWhIWI45jiVlJAcJ/NzojA="
+      }
+    },
     "4.35.1": {
       "observedAt": "2026-12-04T07:57:30.148368636+00:00",
       "hashes": {
