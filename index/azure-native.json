@@ -2,6 +2,24 @@
   "version": 1,
   "provider": "azure-native",
   "entries": {
+    "3.32.2": {
+      "observedAt": "2026-12-15T13:57:53.077543620+00:00",
+      "hashes": {
+        "darwin-amd64": "sha256-eRgbEw8g8mNQSx2zqnpYWdxFNrcUCegNBi/CBOdIxzI=",
+        "darwin-arm64": "sha256-Oe7mkXXwK76KajRk90/lQlTWfvcEudWfrppTLEcb7ps=",
+        "linux-amd64": "sha256-WrUkv+3gB0flJjFH2Npeue9MTP8hhgqqCXyKf1lMAuw=",
+        "linux-arm64": "sha256-fHbYyuBAX5uUJmndvPlYaVfpdMrKoOP5jXpTXjJAxus="
+      }
+    },
+    "3.32.1": {
+      "observedAt": "2026-12-15T13:57:53.077543620+00:00",
+      "hashes": {
+        "darwin-amd64": "sha256-B0pr8IM9eKWFLI2FoBf5J47F/AwCodF4zKKfCeHSels=",
+        "darwin-arm64": "sha256-wDsnkfX0DfvsujOJZYFRVRCY15a6TUQbSoZtTr0Nf0Q=",
+        "linux-amd64": "sha256-rLQBwRvpmmYX+Lkx0/yNsdhcLj70Ta5adg/6mP7+s5I=",
+        "linux-arm64": "sha256-fd7hovlj81xFh8+jtIb3MI/zvJyAK4h58QVc55GW+XY="
+      }
+    },
     "3.32.0": {
       "observedAt": "2026-11-19T20:39:53.785229017+00:00",
       "hashes": {

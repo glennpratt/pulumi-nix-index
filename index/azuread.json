@@ -2,6 +2,24 @@
   "version": 1,
   "provider": "azuread",
   "entries": {
+    "6.11.4": {
+      "observedAt": "2026-12-15T13:57:53.077543620+00:00",
+      "hashes": {
+        "darwin-amd64": "sha256-yYwDrQBmEwK6rO77TpTow5f2ETOycoGdbVz7bssrhYQ=",
+        "darwin-arm64": "sha256-ffrNX78Vnu/bpZoFVwQIOMwjynXO8Gz73vfsay3bfyc=",
+        "linux-amd64": "sha256-dmZao7zOB1/XYTwtLgBWrg4wia5QgBgTvWg5eIeSC/k=",
+        "linux-arm64": "sha256-BixArSkCB/vkLFKRSLVkTOoIk3Hywl/4dbinyewv9mI="
+      }
+    },
+    "6.11.3": {
+      "observedAt": "2026-12-15T13:57:53.077543620+00:00",
+      "hashes": {
+        "darwin-amd64": "sha256-6qUk61v+xJ6VD2pxH6NyGVfAeQKqgou5s+M+k2DBzyQ=",
+        "darwin-arm64": "sha256-tgCs85C7E4Zv5yRy6oIhJHrsbAb+G4VTZ9OTir4Ev5Q=",
+        "linux-amd64": "sha256-ZH8vcZpXPUj/Id1unGsZ+EbWuKEuBYLt88qzr7yIGso=",
+        "linux-arm64": "sha256-hHYe59mWDZThpWk3rutVv+X1l9YEfsbgOhtsHOK1v0M="
+      }
+    },
     "6.11.2": {
       "observedAt": "2026-10-27T22:16:09.909002977+00:00",
       "hashes": {

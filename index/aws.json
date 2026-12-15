@@ -2,6 +2,24 @@
   "version": 1,
   "provider": "aws",
   "entries": {
+    "7.58.0": {
+      "observedAt": "2026-12-15T13:57:53.077543620+00:00",
+      "hashes": {
+        "darwin-amd64": "sha256-sZX0KjfeX1v2aIT5nVIgYPQc4MzUmD3/n3yh0O+RkOA=",
+        "darwin-arm64": "sha256-z4YKrF62bDqpbp0+kzNjNJebG+GadugT07L5x1+qk7c=",
+        "linux-amd64": "sha256-xCN5eQcEjg70JBFkIfc6JXYMBZylAruSGYw5Wl2CFNE=",
+        "linux-arm64": "sha256-UaVWAYyQB8GND6XXC+BnwLQGGKf73IV8AJDnDOrjgc0="
+      }
+    },
+    "7.57.0": {
+      "observedAt": "2026-12-15T13:57:53.077543620+00:00",
+      "hashes": {
+        "darwin-amd64": "sha256-8wxshE39rIcvF+PkQ6SPAVHj9KUGjbjQCe+aODDR3sE=",
+        "darwin-arm64": "sha256-UWNvUKT7lGYTBxOAUiqgsnnLqHu7Wjo4dldNalOFmXA=",
+        "linux-amd64": "sha256-gBDVmspvtNvoZ2s9ve837TjVvvEGWu/h1/uwk3kBeWY=",
+        "linux-arm64": "sha256-NAAbk1p0NjXaYsrYfBR6YfHs8raE8EYZuV+hO2VNg9A="
+      }
+    },
     "7.56.0": {
       "observedAt": "2026-12-08T02:03:22.967117642+00:00",
       "hashes": {
