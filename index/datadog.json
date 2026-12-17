@@ -2,6 +2,15 @@
   "version": 1,
   "provider": "datadog",
   "entries": {
+    "5.24.0": {
+      "observedAt": "2026-12-17T05:55:00.780948605+00:00",
+      "hashes": {
+        "darwin-amd64": "sha256-uXZSrdGOWfdxgSc0tV591TielPx7XCg5oqhl2aEcMFo=",
+        "darwin-arm64": "sha256-DWt0Kin9hIB0yAOi98XiOSmBBV32oHTMRKHh08B4Dxk=",
+        "linux-amd64": "sha256-nDyz4QGmVX42UEjFABKAJO9gkSDAESB1jvxvOGhdHd4=",
+        "linux-arm64": "sha256-PiOh3kKXkyieq6a1inFfenk9weXjaroT+Jf3AtNY2ro="
+      }
+    },
     "5.23.0": {
       "observedAt": "2026-12-11T15:10:12.808312165+00:00",
       "hashes": {
