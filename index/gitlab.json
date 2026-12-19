@@ -2,6 +2,15 @@
   "version": 1,
   "provider": "gitlab",
   "entries": {
+    "10.6.0": {
+      "observedAt": "2026-12-19T05:15:47.957146990+00:00",
+      "hashes": {
+        "darwin-amd64": "sha256-3G+iVLh9fg9Fbl339A+3Rn7eAG8gISAxM1qAXJ6F/Ac=",
+        "darwin-arm64": "sha256-92LQWECrIEOuLl7wr8LASSOjIF1KZLE1L62yrpSv4mM=",
+        "linux-amd64": "sha256-gdsISJSQvO1M7A0utmX+dbggXaUX0HtBhOPRSIb1R/E=",
+        "linux-arm64": "sha256-6uCaeB1JekS2X22DviaUy4RawGfd3bzJXiGef/RvI+Q="
+      }
+    },
     "10.5.0": {
       "observedAt": "2026-11-20T07:19:03.842031853+00:00",
       "hashes": {
