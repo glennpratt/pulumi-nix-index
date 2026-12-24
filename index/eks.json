@@ -2,6 +2,15 @@
   "version": 1,
   "provider": "eks",
   "entries": {
+    "4.8.0": {
+      "observedAt": "2026-12-24T22:57:47.136085419+00:00",
+      "hashes": {
+        "darwin-amd64": "sha256-Z8unkq921mBBy5humQ+1hx8bXZ1a7844kt/Fv86ym0Q=",
+        "darwin-arm64": "sha256-7mF3ZPl3ewcQRDm3eMb66Jv0sY8mqadBXsC1O909y9A=",
+        "linux-amd64": "sha256-ABUdmT0SfZTkaM0CAtxTr9OopVgW/AxzEv4DrNJeqJg=",
+        "linux-arm64": "sha256-XYCvdffPV9eUuudkOmoan+ZC2GmPzwZntCWtP87I/v4="
+      }
+    },
     "4.7.0": {
       "observedAt": "2026-12-10T22:48:51.789956399+00:00",
       "hashes": {

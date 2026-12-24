@@ -2,6 +2,15 @@
   "version": 1,
   "provider": "snowflake",
   "entries": {
+    "2.24.0": {
+      "observedAt": "2026-12-24T22:57:47.136085419+00:00",
+      "hashes": {
+        "darwin-amd64": "sha256-BVb7TQour/JmjnIQEibWqX4oZuCnJoKSMVV0CO5C+fE=",
+        "darwin-arm64": "sha256-P4DZVv0fAXCCblJ2sJZcqlAsi6NV3XIkE5RoLw91yDY=",
+        "linux-amd64": "sha256-SrXmWFO0iVJuQwvnxjyr1eLYhaGxHwEt8zIEguefwx8=",
+        "linux-arm64": "sha256-zPh/IrUasOES65HQmXdVUlaLoKot/hD7mFcWOOG7nzs="
+      }
+    },
     "2.23.1": {
       "observedAt": "2026-12-24T13:56:13.880851467+00:00",
       "hashes": {
