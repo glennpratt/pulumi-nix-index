@@ -2,6 +2,15 @@
   "version": 1,
   "provider": "vault",
   "entries": {
+    "7.15.1": {
+      "observedAt": "2026-12-24T13:56:13.880851467+00:00",
+      "hashes": {
+        "darwin-amd64": "sha256-ujNc6C7D4TT5O31zg+DsCIcsjFFePbYQPjNPOOkk9sE=",
+        "darwin-arm64": "sha256-Q588b6PoO+B7eNUR5vCKSSEGeoAatLiZLk1V23fAc2c=",
+        "linux-amd64": "sha256-+XaJI6ZKxx1oh1Czgi3WkZqPApmNTtPNHvOVz6zsVSM=",
+        "linux-arm64": "sha256-n+LeJFGnbmESsCa2t/dmOyZyxCVt1QquzXOlDvTxpgk="
+      }
+    },
     "7.15.0": {
       "observedAt": null,
       "hashes": {},

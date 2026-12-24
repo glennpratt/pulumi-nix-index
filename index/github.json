@@ -2,6 +2,15 @@
   "version": 1,
   "provider": "github",
   "entries": {
+    "6.15.2": {
+      "observedAt": "2026-12-24T13:56:13.880851467+00:00",
+      "hashes": {
+        "darwin-amd64": "sha256-NYJfFLHNVBWWxthBpRYvoYQ7Wp7eYUtgS9SazHvu6uk=",
+        "darwin-arm64": "sha256-ulS+P6xUkU+YwlLAuqK8/IhySks/U+7ELq0vjd+GpKA=",
+        "linux-amd64": "sha256-9xHAYM0BUO4OfeZGHg19IwodFZrnfo13pFdfv9/o5pA=",
+        "linux-arm64": "sha256-EHMniE36H1lrMJG31J+iC/9Tuodd4vBqqkQz9C1LyCA="
+      }
+    },
     "6.15.1": {
       "observedAt": "2026-11-02T15:57:55.709651457+00:00",
       "hashes": {

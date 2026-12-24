@@ -2,6 +2,15 @@
   "version": 1,
   "provider": "tls",
   "entries": {
+    "5.6.4": {
+      "observedAt": "2026-12-24T13:56:13.880851467+00:00",
+      "hashes": {
+        "darwin-amd64": "sha256-LOd59JY7fdgh3JlAv8CcnpQT6/tbTf84Mf0r/YC5CjU=",
+        "darwin-arm64": "sha256-BI47KO6WFzcV58gA0BPytZH/nOVLAD92ox03cnsW4wA=",
+        "linux-amd64": "sha256-0YrzqpPcbK9zFJ7I2LLC+bsuwgfILaD+Gkj4YPuUKDo=",
+        "linux-arm64": "sha256-jn/hp/tMTMgXD9fnpq0YIa3QPe0enyITekqnMPbbxPU="
+      }
+    },
     "5.6.3": {
       "observedAt": "2026-11-02T15:57:55.709651457+00:00",
       "hashes": {

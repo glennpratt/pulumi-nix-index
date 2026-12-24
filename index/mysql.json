@@ -2,6 +2,15 @@
   "version": 1,
   "provider": "mysql",
   "entries": {
+    "3.3.5": {
+      "observedAt": "2026-12-24T13:56:13.880851467+00:00",
+      "hashes": {
+        "darwin-amd64": "sha256-/AWFwvBYst78ROkgsE8MztSSuOWhVFxQEmNmj3iQc7w=",
+        "darwin-arm64": "sha256-KaGQQkFNuNajGFBpXwWMOefSqm/75eOdQz3BVEa3Mcw=",
+        "linux-amd64": "sha256-43lOg4sMRwOXUsG2OFpSg3K6i00Z+8WkH9HU/gv5lGc=",
+        "linux-arm64": "sha256-0nO1ZXxIp9Z4OxIpImBvI8lx5hoY/Fv63bx0ARknr6I="
+      }
+    },
     "3.3.4": {
       "observedAt": "2026-11-02T15:57:55.709651457+00:00",
       "hashes": {

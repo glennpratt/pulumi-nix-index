@@ -2,6 +2,15 @@
   "version": 1,
   "provider": "random",
   "entries": {
+    "4.21.7": {
+      "observedAt": "2026-12-24T13:56:13.880851467+00:00",
+      "hashes": {
+        "darwin-amd64": "sha256-kIBKn9qNPEab3weukQtuFT7i0wQ8G6N1cwPfYH3FGkU=",
+        "darwin-arm64": "sha256-L5BlIFZna9hjMIqUCC7/+45jjmrgHp8rwM7Co5jJQ68=",
+        "linux-amd64": "sha256-ZKXYYxH0MW1QNpBOPRyP1M/YyKlxPPnpf+ViWuu1R8Q=",
+        "linux-arm64": "sha256-hTYeLbRXto29lFQN+8cZPfAxVFIP8wMnPVbz7nvi00I="
+      }
+    },
     "4.21.6": {
       "observedAt": "2026-11-02T15:57:55.709651457+00:00",
       "hashes": {

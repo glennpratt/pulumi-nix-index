@@ -2,6 +2,15 @@
   "version": 1,
   "provider": "postgresql",
   "entries": {
+    "3.18.4": {
+      "observedAt": "2026-12-24T13:56:13.880851467+00:00",
+      "hashes": {
+        "darwin-amd64": "sha256-BTSZoQYyGCewlCVcvzgAlVdLA9kr1ZOpQKCk7M4ucSI=",
+        "darwin-arm64": "sha256-AtX/8+ysvaler1Hk/ht+6n1Zd6r8Bt9Et52kCLH/dc8=",
+        "linux-amd64": "sha256-MoDacCTbThCkUV3uitH9jeQrhofzlR7p9g5xyE3PFZ8=",
+        "linux-arm64": "sha256-BAznrz2i8XRqDCQm57k2VXHLEwMpymwxDnQA8be7cNw="
+      }
+    },
     "3.18.3": {
       "observedAt": "2026-11-02T15:57:55.709651457+00:00",
       "hashes": {

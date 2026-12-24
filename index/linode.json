@@ -2,6 +2,15 @@
   "version": 1,
   "provider": "linode",
   "entries": {
+    "6.10.1": {
+      "observedAt": "2026-12-24T13:56:13.880851467+00:00",
+      "hashes": {
+        "darwin-amd64": "sha256-XHmg2Dst0rqumPfveituBeKptGYJR+DattnhDTkyrFA=",
+        "darwin-arm64": "sha256-4trPrfbMmoOESOyJCgvGHXqACOnRiQz+7E+sB65+1vg=",
+        "linux-amd64": "sha256-9O+IpheBtp8nxMaQ2AMZwhtFQ+sTTmrxbiLPQb33YF8=",
+        "linux-arm64": "sha256-Sjy1w4XvMPi0NMG0h0fngx5qxTOO9InvI/n0wXt5vA0="
+      }
+    },
     "6.10.0": {
       "observedAt": "2026-11-20T07:19:03.842031853+00:00",
       "hashes": {
